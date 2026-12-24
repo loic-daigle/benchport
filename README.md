@@ -15,7 +15,15 @@ An open hardware (non-commercial) under-desk docking station for electronics ben
 
 **Live design:** the editable EasyEDA project (latest schematic and PCB) is on [OSHWLab](https://oshwlab.com/loicdaigle31/project_urejofry). This repo holds the cleaned-up documentation, the PD firmware and tested snapshots of each hardware revision.
 
-### Final desk integration (render)
+### Installed in the desk
+
+| Ports flush in the desk | With a device plugged in | With the debug puck |
+|:---:|:---:|:---:|
+| ![Ports flush in the desk](docs/images/benchport_desk_ports.jpg) | ![With a device plugged in](docs/images/benchport_desk_plugged.jpg) | ![With the debug puck](docs/images/benchport_desk_puck.jpg) |
+
+*The port block is cut straight into the solid cherry desk top (11 mm), with the pogo-pin puck dock just below it. The electronics mount underneath.*
+
+### Concept render
 
 | Without the debug puck | With the debug puck |  
 |:---:|:---:|
@@ -141,7 +149,7 @@ Open the `.epro2` files with **File → Open → EasyEDA Pro project** in EasyED
 
 ## Status
 
-**Working.** The assembled prototype is tested: the TUSB8041A hub, CH334P and CH347F all enumerate under Windows, and the laptop charges at up to 100 W through the PD output.
+**Working and installed.** The prototype is mounted under the desk and tested: the TUSB8041A hub, CH334P and CH347F all enumerate under Windows, and the laptop charges at up to 100 W through the PD output.
 
 ## Roadmap
 
@@ -151,6 +159,7 @@ Open the `.epro2` files with **File → Open → EasyEDA Pro project** in EasyED
 - [x] Configure and flash the TPS25751 EEPROM
 - [x] Raise laptop charging to 100 W
 - [x] Publish documentation on GitHub
+- [x] Cut the port block into the desk and install the dock
 - [ ] Design and print the full set of accessory pucks
 - [ ] Test the level shifter with long puck cables
 - [ ] Write the user guide
